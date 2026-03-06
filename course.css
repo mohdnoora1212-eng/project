@@ -1,0 +1,30 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+.video {
+    margin: 30px;
+}
+
+.topics {
+    background: white;
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    text-align: left;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    background: black;
+    color: white;
+    padding: 6px 12px;
+    text-decoration: none;
+}
